@@ -1,0 +1,8 @@
+Fiction,The Great Gatsby,F. Scott Fitzgerald,Printed,180
+Science,Quantum Physics 101,Albert Einstein,EBook,4.5
+Mystery,Sherlock Holmes,Arthur Conan Doyle,Printed,320
+Biography,Steve Jobs,Walter Isaacson,Printed,656
+NonFiction,Sapiens,Yuval Noah Harari,EBook,6.2
+Fiction,To Kill a Mockingbird,Harper Lee,Printed,281
+Science,A Brief History of Time,Stephen Hawking,EBook,3.8
+Mystery,Gone Girl,Gillian Flynn,Printed,422
